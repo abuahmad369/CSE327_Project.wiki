@@ -2,10 +2,6 @@
 
 [![⬇️ Download SRS File](https://img.shields.io/badge/⬇️_Download_SRS_File-059669?style=for-the-badge&logo=microsoftword&logoColor=white)](https://github.com/user-attachments/files/22992121/Software.Requirements.Specification.Document.docx)
 
-> A secure, transparent, and digital voting platform for universities.
-
-[Software Requirements Specification Document.docx](https://github.com/user-attachments/files/22992121/Software.Requirements.Specification.Document.docx)
-
 **Software Requirements Specification Document (SRS)**
 
 **Project Title:** University E-Voting System  
