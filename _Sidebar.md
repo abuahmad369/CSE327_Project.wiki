@@ -13,7 +13,7 @@
 ---
 
 ## 3. Software Requirements Specification
-[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-059669?style=for-the-badge&logo=notion&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/srs-draft)
+[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-059669?style=for-the-badge&logo=notion&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Software-Requirements-Specification)
 
 
 ---
