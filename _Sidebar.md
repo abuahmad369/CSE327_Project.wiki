@@ -13,7 +13,7 @@
 ---
 
 ## 3. SRS  
-[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-059669?style=for-the-badge&logo=notion&logoColor=white)](https://github.com/user-attachments/files/22992121/Software.Requirements.Specification.Document.docx)
+[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-059669?style=for-the-badge&logo=notion&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/srs-draft)
 
 
 ---
