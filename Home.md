@@ -36,5 +36,3 @@ It ensures confidentiality, prevents vote duplication, and maintains transparenc
 - [[Meeting Agenda 01]]
 
 ---
-
-✅ **Prepared by Team 𝙁𝙤𝙪𝙧𝘼**
