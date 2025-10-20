@@ -9,7 +9,16 @@
 **Software Requirements Specification Document (SRS)**
 
 **Project Title:** University E-Voting System  
-**Course:** CSE 327 - Software Engineering  
+**Course:** CSE 327 - Software Engineering 
+## 🧑‍💻 Prepared By
+
+| Student ID   | Name                | Role                     |
+|---------------|---------------------|---------------------------|
+| 2111346642    | Imtiaz Ahmed        | Developer / Team Member   |
+| 2121725042    | Abu Ahmad           | Developer / Team Member   |
+| 2121833642    | Tamim Ahmed Rijan | Developer / Team Member |
+| 2132537642    | Md. Shaiful Alam    | Developer / Team Member   |
+
 **Date:** 19<sup>th</sup> October 2025
 
 **Chapter 01**
