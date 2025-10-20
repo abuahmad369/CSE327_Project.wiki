@@ -1,6 +1,5 @@
 # 🗳️ University E-Voting System Dashboard  
-> Choose your section and **cast your access vote** 🗳️  
-
+ 
 ---
 ## 1. Coding Standard  
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-FF0000?style=for-the-badge&logo=git&logoColor=white)](https://github.com/yourusername/yourrepo/wiki/Coding-Standard)
