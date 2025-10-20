@@ -1,22 +1,29 @@
 # 🗳️ University E-Voting System
 
-A secure, transparent, and user-friendly web application for conducting **university elections** digitally ensuring fairness, integrity, and accessibility for all students and administrators.
+A secure, transparent, and user-friendly web application for conducting **university elections** digitally — ensuring fairness, integrity, and accessibility for all students and administrators.
 
 ---
 
 ## 📘 Overview
 
 The **University E-Voting System** is a web-based platform that transforms traditional paper elections into a **modern, secure digital process**.  
-It ensures confidentiality, prevents vote duplication, and maintains transparency through **token-based authentication**, **encrypted data storage**, and **non-identifying audit logs**
+It ensures confidentiality, prevents vote duplication, and maintains transparency through:
+
+- ✅ **Token-based authentication**  
+- 🔒 **Encrypted data storage**  
+- 🧾 **Non-identifying audit logs**
+
 ---
 
 ## 👥 Contributors
 
-| Student ID   | Name                | Role                     |
-|---------------|---------------------|---------------------------|
-| 2111346642    | Imtiaz Ahmed        | Developer / Team Member   |
-| 2121725042    | Abu Ahmad           |    Developer / Team Member|
-| 2121833642    | Tamim Ahmed Rijan | Developer / Team Member |
-| 2132537642    | Md. Shaiful Alam    | Developer / Team Member   |
+| Student ID | Name | Role |
+|-------------|--------------------|----------------------------|
+| 2111346642 | Imtiaz Ahmed | Developer / Team Member |
+| 2121725042 | Abu Ahmad | Developer / Team Member |
+| 2121833642 | Tamim Ahmed Rijan | Developer / Team Member |
+| 2132537642 | Md. Shaiful Alam | Developer / Team Member |
 
 ---
+
+✅ **Prepared by Team 𝙁𝙤𝙪𝙧𝘼**
