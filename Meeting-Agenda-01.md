@@ -23,5 +23,10 @@
 
 ![Meeting Agenda 01](https://github.com/user-attachments/assets/23441d55-7303-49e6-b958-2f995a84acfa)
 
+[![⬇️ Download Meeting Agenda 01](https://img.shields.io/badge/⬇️_Download_SRS_File-059669?style=for-the-badge&logo=microsoftword&logoColor=white)](https://github.com/user-attachments/files/22999150/Full.and.Final.SRS.pdf)
+## 📘 SRS Preview
+
+[![📄 Open SRS PDF](https://img.shields.io/badge/Open_SRS_PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/blob/main/docs/Final%20SRS/Full%20and%20Final%20SRS.pdf)
+
 
 [Meeting Agenda 01.pdf](https://github.com/user-attachments/files/23004831/Meeting.Agenda.01.pdf)
