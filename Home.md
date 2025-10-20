@@ -89,9 +89,3 @@ It ensures confidentiality, prevents vote duplication, and maintains transparenc
 | 2132537642    | Md. Shaiful Alam    | Developer / Team Member   |
 
 ---
-
-## 🧠 Quote
-
-> “Technology can’t vote but it can make sure that every student’s voice is heard.”
-
----
