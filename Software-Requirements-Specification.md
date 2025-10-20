@@ -11,7 +11,7 @@
 **Project Title:** University E-Voting System  
 **Course:** CSE 327 - Software Engineering 
 
-**📜Prepared By**
+**Prepared By**
 
 | Student ID   | Name                | Role                     |
 |---------------|---------------------|---------------------------|
