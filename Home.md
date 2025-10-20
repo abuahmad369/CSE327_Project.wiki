@@ -1,6 +1,6 @@
 # 🗳️ University E-Voting System
 
-A secure, transparent, and user-friendly web application for conducting **university elections** digitally — ensuring fairness, integrity, and accessibility for all students and administrators.
+A secure, transparent, and user-friendly web application for conducting **university elections** digitally ensuring fairness, integrity, and accessibility for all students and administrators.
 
 ---
 
