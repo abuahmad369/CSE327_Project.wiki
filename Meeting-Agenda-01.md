@@ -21,4 +21,7 @@
 - **Allocate one/two team members to check coding standards. They should come up with at least 2 coding standards.**
 - **Allocate one/two team members to check documentation tool(s). They should come up with at least 1-2 tools (with brief summary of the usage, advantages, and disadvantages) for source code-level documentation.**
 
+![Meeting Agenda 01](https://github.com/user-attachments/assets/23441d55-7303-49e6-b958-2f995a84acfa)
+
+
 [Meeting Agenda 01.pdf](https://github.com/user-attachments/files/23004831/Meeting.Agenda.01.pdf)
