@@ -1,7 +1,5 @@
 # 🗳️ University E-Voting System
 <img width="704" height="591" alt="image" src="https://github.com/user-attachments/assets/77659ffe-76fe-46cf-b546-970af728e793" />
-<img width="659" height="523" alt="image" src="https://github.com/user-attachments/assets/e3dbbf19-abfa-44df-822f-fcbd8a2be114" />
-
 
 A secure, transparent, and user-friendly web application for conducting **university elections** digitally — ensuring fairness, integrity, and accessibility for all students and administrators.
 
