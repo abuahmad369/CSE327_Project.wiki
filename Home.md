@@ -32,12 +32,8 @@ It ensures confidentiality, prevents vote duplication, and maintains transparenc
 
 ## 📚 Table of Contents  
 
-- [[Final SRS File]]
-- [[Final SRS with Index]]
-- [[Final srs with index (main srs)]]
-- [[Meeting Agenda 01]]
 - [[Software Requirements Specification]]
-- [[srs draft]]
+- [[Meeting Agenda 01]]
 
 ---
 
