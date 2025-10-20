@@ -1,6 +1,6 @@
 # 🗳️ University E-Voting System
 
-[![⬇️ Download SRS File](https://img.shields.io/badge/⬇️_Download_SRS_File-059669?style=for-the-badge&logo=microsoftword&logoColor=white)](https://github.com/user-attachments/files/22992121/Software.Requirements.Specification.Document.docx)
+[![⬇️ Download SRS File](https://img.shields.io/badge/⬇️_Download_SRS_File-059669?style=for-the-badge&logo=microsoftword&logoColor=white)](https://github.com/user-attachments/files/22998098/Software.Requirements.Specification.Document.pdf)
 ## 📘 SRS Preview
 
 [![📄 Open SRS PDF](https://img.shields.io/badge/Open_SRS_PDF-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/blob/main/docs/Software%20Requirements%20Specification%20Document.pdf)
