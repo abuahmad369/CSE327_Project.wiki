@@ -10,12 +10,11 @@
 
 **Project Title:** University E-Voting System  
 **Course:** CSE 327 - Software Engineering  
-**Prepared By:**  
 **Date:** 19<sup>th</sup> October 2025
 
 **Chapter 01**
 
-**1\. Introduction**
+## **1\. Introduction**
 
 **1.1 Purpose**
 
@@ -147,9 +146,148 @@ System failures, voter or results data loss may occur as a result of system erro
 
 Active requirements are added, post-development start date (by vote, admin or election-committee members). Regular contact with constituents is needed to handle these shifting expectations.
 
+**Chapter 02**
+
+## **2\. Overall Description**
+
+### 2.1 User Classes and Characteristics
+
+#### **2.1.1 User Class: Students (Voters and Candidates)**
+
+Students are the principal users of the University E-Voting System. They access the system through a secure web interface using their institutional credentials. Students may register as voters or candidates, depending on eligibility. They are expected to possess basic computer and internet-browsing skills. Each student can cast only one vote per election and view results after publication.
+
+#### **2.1.2 User Class: Election Officers / Faculty Administrators**
+
+Election Officers (faculty or authorized staff) configure, monitor, and supervise the entire election process. They create election events, verify candidate applications, manage voter eligibility, and ensure compliance with university regulations. Their technical expertise is moderate, and they utilize an administrative web dashboard for control and reporting.
+
+#### **2.1.3 User Class: System Administrators**
+
+System Administrators maintain the underlying infrastructure of the platform. They manage the Python-based backend services, databases, and network configurations. Their role requires advanced technical skills, and they possess full access privileges for maintenance, backups, and security enforcement.
+
+### 2.2 User Needs
+
+#### **2.2.1 Students (Voters and Candidates)**
+
+- Need an intuitive and responsive web interface built with HTML and CSS to navigate, authenticate, and cast votes.  
+
+- Require secure login and confirmation that each vote is confidential and immutable.  
+
+- Expect real-time election information and transparent publication of results.
+- Candidates need a structured nomination process and automated notification of approval status.  
+    <br/>
+
+#### **2.2.2 Election Officers / Faculty Administrators**
+
+- Require backend tools for creating elections, defining eligibility criteria, and approving candidates.
+- Need automated result generation and graphical summaries to ensure efficiency and accuracy.
+- Expect access logs and audit trails for post-election verification.
+- Require the ability to export reports and statistics for university archives.  
+
+#### **2.2.3 System Administrators**
+
+- Need access to server configurations and database management utilities.
+- Require detailed system logs for debugging, performance monitoring, and security auditing.
+- Expect comprehensive technical documentation for deployment and maintenance procedures.
+
+**  
+2.3 Operating Environment**
+
+#### **2.3.1 Hardware Platform**
+
+- Client: Any device (desktop, laptop, tablet, smartphone) capable of running a modern web browser.
+- Server: University-hosted or cloud server with a multi-core processor, 8 GB RAM minimum, 100 GB storage, and redundant backup drives.  
+
+**2.3.2 Operating System and Versions**
+
+- Server OS: Linux (Ubuntu Server 22.04 LTS) or Windows Server 2022.
+- Client OS: Windows 10 / 11, macOS, Android, or iOS.
+  - 1. **Software Components and Applications**
+- Frontend: HTML5, CSS3, and JavaScript (for interactivity and responsive design).
+- Backend: Python using Django or Flask framework.
+- Web Server: Apache or Nginx configured with uWSGI / Gunicorn for Python applications.
+- Database: MySQL or PostgreSQL for relational data storage.
+
+**2.3.4 Database Compatibility**
+
+The database stores encrypted votes, user credentials (hashed), and election metadata. It supports SQL queries, relational integrity, and backup scheduling through Python database connectors.
+
+#### **2.3.5 Interoperability**
+
+The system integrates with the university's Single Sign-On (SSO) or LDAP authentication server. It is interoperable with institutional email systems for automatic notifications and supports all major browsers (Chrome, Firefox, Edge, and Safari).
+
+#### **2.3.6 Network Requirements**
+
+A reliable LAN / internet connection is required throughout the election period. The backend server must handle concurrent HTTP requests efficiently using asynchronous Python processing and load balancing if hosted on cloud infrastructure.
+
+#### **2.3.7 Security Considerations**
+
+- All data transmissions occur via HTTPS (SSL/TLS).  
+
+- Passwords are hashed (Bcrypt/SHA-256) and votes are encrypted before storage.  
+
+- Role-based access control (RBAC) prevents unauthorized operations.  
+
+- Audit logs and anomaly detection are enforced through Python middleware scripts.  
+
+### 2.4 Constraints
+
+#### **2.4.1 Technical Constraints**
+
+The system will function entirely as a browser-based web application using HTML/CSS for the interface and Python for the backend. No mobile-native or offline version is required. It must handle at least 1,000 simultaneous logins.
+
+#### **2.4.2 Time Constraints**
+
+Voting sessions and registration periods are predefined by administrators. Access is automatically locked after the configured election deadline.
+
+#### **2.4.3 Budget Constraints**
+
+The project prioritizes open-source tools (Python, Django, and MySQL) to minimize software costs. Hosting will utilize existing university servers or a limited-cost cloud instance.
+
+#### **2.4.4 Regulatory and Compliance Constraints**
+
+All operations must conform to the university's election guidelines, data-protection acts, and ethical standards governing electronic voting systems.
+
+#### **2.4.5 Resource Constraints**
+
+System efficiency depends on server bandwidth, university network quality, and IT-staff availability during active elections.
+
+### 2.5 Assumptions
+
+#### **2.5.1 User Participation**
+
+All eligible students will actively participate in elections and adhere to voting regulations.
+
+#### **2.5.2 User Proficiency**
+
+Users possess basic familiarity with web browsers and online authentication procedures.
+
+#### **2.5.3 Administrator Authority**
+
+Election Officers and System Administrators have official authorization to configure elections and release results.
+
+#### **2.5.4 Document Accessibility**
+
+User manuals, administrator guides, and technical setup instructions will be available in PDF and HTML formats.
+
+#### **2.5.5 Document Relevance**
+
+This SRS remains valid until major technological or policy updates require revision.
+
+#### **2.5.6 Aligned Objectives**
+
+All stakeholders share the common goal of ensuring secure, efficient, and transparent university elections.
+
+#### **2.5.7 Stakeholder Collaboration**
+
+Effective coordination among developers, testers, administrators, and the Election Committee is assumed throughout the project.
+
+#### **2.5.8 Consistent Connectivity**
+
+Stable internet connectivity and uninterrupted server uptime are assumed during the entire election cycle.
+
 **Chapter 03**
 
-**3\. Requirements**
+## **3\. Requirements**
 
 **3.1 Functional Requirements**
 
