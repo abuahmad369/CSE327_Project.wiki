@@ -26,3 +26,8 @@
 [![⬇️ Download Meeting Agenda 01](https://img.shields.io/badge/⬇️_Download_Meeting_Agenda_01-059669?style=for-the-badge&logo=microsoftword&logoColor=white)](https://github.com/user-attachments/files/23004831/Meeting.Agenda.01.pdf)
 
 [![📄 Open Meeting Agenda 01](https://img.shields.io/badge/Open_Meeting_Agenda_01-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/blob/main/docs/Meeting/Meeting%201/Meeting%20Agenda/Meeting%20Agenda%2001.pdf)
+
+<p align="center">
+  <img width="320" height="320" alt="online-voting" src="https://github.com/user-attachments/assets/2422ca95-a33d-4f51-9e25-f25ae51952da" />
+</p>
+
