@@ -189,8 +189,7 @@ System Administrators maintain the underlying infrastructure of the platform. Th
 - Require detailed system logs for debugging, performance monitoring, and security auditing.
 - Expect comprehensive technical documentation for deployment and maintenance procedures.
 
-**  
-2.3 Operating Environment**
+**2.3 Operating Environment**
 
 #### **2.3.1 Hardware Platform**
 
