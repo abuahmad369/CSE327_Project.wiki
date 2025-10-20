@@ -92,6 +92,6 @@ It ensures confidentiality, prevents vote duplication, and maintains transparenc
 
 ## 🧠 Quote
 
-> “Technology can’t vote — but it can make sure that every student’s voice is heard.”
+> “Technology can’t vote but it can make sure that every student’s voice is heard.”
 
 ---
