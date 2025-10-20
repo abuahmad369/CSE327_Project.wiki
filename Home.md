@@ -88,11 +88,6 @@ It ensures confidentiality, prevents vote duplication, and maintains transparenc
 | 2121833642    | Tamim Ahmed Rijan | Developer / Team Member |
 | 2132537642    | Md. Shaiful Alam    | Developer / Team Member   |
 
-> 🗳️ *We are the makers of the **University E-Voting System**, dedicated to building a secure and transparent digital voting experience.*
-
-
-
-
 ---
 
 ## 🧠 Quote
