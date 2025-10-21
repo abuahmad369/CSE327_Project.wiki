@@ -69,4 +69,5 @@ Date: October 25, 2025
 ![Meeting Minutes Document 1-images-1](https://github.com/user-attachments/assets/c7370643-f8fb-4f81-aafa-0093767de4c4)
 
 
+
 ![Meeting Minutes Document 1.pdf](https://github.com/user-attachments/files/23013856/Meeting.Minutes.Document.1.pdf)
