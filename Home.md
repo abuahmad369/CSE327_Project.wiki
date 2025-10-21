@@ -34,5 +34,5 @@ It ensures confidentiality, prevents vote duplication, and maintains transparenc
 
 - [[Software Requirements Specification]]
 - [[Meeting Agenda 01]]
-
+- [[Meeting Minutes Document 1]]
 ---
