@@ -58,8 +58,8 @@ To finalize the programming language, framework, and tech stack for the Universi
 | --- | --- | --- |
 | Code Standard 1 | TAR | Oct 24, 2025 |
 | Code Standard 2 | IAH | Oct 24, 2025 |
-| Documentation Tool 1 : | AAH | Oct 24, 2025 |
-| Documentation Tool 2 : | SAL | Oct 24, 2025 |
+| Documentation Tool 1 : MkDocs | AAH | Oct 24, 2025 |
+| Documentation Tool 2 : Sphinx| SAL | Oct 24, 2025 |
 
 **Next Meeting**
 
