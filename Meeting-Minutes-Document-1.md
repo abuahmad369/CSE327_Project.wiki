@@ -1,4 +1,4 @@
-[![⬇️ Download Meeting Minutes Document 1](https://img.shields.io/badge/⬇️_Download_Meeting_Minutes_Document_1-059669?style=for-the-badge&logo=microsoftword&logoColor=white)](https://github.com/user-attachments/files/23013856/Meeting.Minutes.Document.1.pdf)
+[![⬇️ Download Meeting Minutes Document 1](https://img.shields.io/badge/⬇️_Download_Meeting_Minutes_Document_1-059669?style=for-the-badge&logo=microsoftword&logoColor=white)](https://github.com/user-attachments/files/23058729/Meeting.Minutes.Document.1.main.pdf)
 
 [![📄 Open Meeting Minutes Document 1](https://img.shields.io/badge/Open_Meeting_Minutes_Document_1-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/blob/main/docs/Meeting/Meeting%201/Meeting%20Minutes%20Document%201/Meeting%20Minutes%20Document%201(main).pdf)
 
@@ -67,4 +67,7 @@ Date: October 25, 2025
 
 ![Meeting Minutes Document 1-images-0](https://github.com/user-attachments/assets/d6cf7aeb-febc-4c6d-b54b-c1001395eb35)
 ![Meeting Minutes Document 1-images-1](https://github.com/user-attachments/assets/c7370643-f8fb-4f81-aafa-0093767de4c4)
+
+
+
 
