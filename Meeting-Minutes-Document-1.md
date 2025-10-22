@@ -65,8 +65,9 @@ To finalize the programming language, framework, and tech stack for the Universi
 
 Date: October 25, 2025
 
-![Meeting Minutes Document 1-images-0](https://github.com/user-attachments/assets/d6cf7aeb-febc-4c6d-b54b-c1001395eb35)
-![Meeting Minutes Document 1-images-1](https://github.com/user-attachments/assets/c7370643-f8fb-4f81-aafa-0093767de4c4)
+![Meeting Minutes Document 1(main)-images-0](https://github.com/user-attachments/assets/23b6256a-1eb4-486f-89ed-8e960d1f7c99)
+![Meeting Minutes Document 1(main)-images-1](https://github.com/user-attachments/assets/d4791a40-c232-460f-8b1e-8a256d2d5d3a)
+
 
 
 
