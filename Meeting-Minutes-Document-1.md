@@ -1,6 +1,6 @@
 [![⬇️ Download Meeting Minutes Document 1](https://img.shields.io/badge/⬇️_Download_Meeting_Minutes_Document_1-059669?style=for-the-badge&logo=microsoftword&logoColor=white)](https://github.com/user-attachments/files/23013856/Meeting.Minutes.Document.1.pdf)
 
-[![📄 Open Meeting Minutes Document 1](https://img.shields.io/badge/Open_Meeting_Minutes_Document_1-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/blob/main/docs/Meeting/Meeting%201/Meeting%20Minutes%20Document%201/Meeting%20Minutes%20Document%201.pdf)
+[![📄 Open Meeting Minutes Document 1](https://img.shields.io/badge/Open_Meeting_Minutes_Document_1-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/blob/main/docs/Meeting/Meeting%201/Meeting%20Minutes%20Document%201/Meeting%20Minutes%20Document%201.docx.pdf)
 
 <p align="center">
   <img width="320" height="320" alt="online-voting" src="https://github.com/user-attachments/assets/2422ca95-a33d-4f51-9e25-f25ae51952da" />
