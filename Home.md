@@ -8,17 +8,6 @@ A secure, transparent, and user-friendly web application for conducting **univer
 
 ---
 
-## 📘 Overview
-
-The **University E-Voting System** is a web-based platform that transforms traditional paper elections into a **modern, secure digital process**.  
-It ensures confidentiality, prevents vote duplication, and maintains transparency through:
-
-- ✅ **Token-based authentication**  
-- 🔒 **Encrypted data storage**  
-- 🧾 **Non-identifying audit logs**
-
----
-
 ## 👥 Contributors
 
 | Student ID | Name | Role |
