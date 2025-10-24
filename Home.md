@@ -24,4 +24,5 @@ A secure, transparent, and user-friendly web application for conducting **univer
 - [[Software Requirements Specification]]
 - [[Meeting Agenda 01]]
 - [[Meeting Minutes Document 1]]
+- [[Code Standards]]
 ---
