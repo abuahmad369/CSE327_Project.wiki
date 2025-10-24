@@ -100,3 +100,9 @@ return "B"
 else:
 
 return "C"
+
+![Coding Standard 2-images-0](https://github.com/user-attachments/assets/03c8fe9f-de16-4853-ac9f-59fe1834ab66)
+![Coding Standard 2-images-1](https://github.com/user-attachments/assets/76247f19-befb-497e-b8ce-5a172a03c494)
+![Coding Standard 2-images-2](https://github.com/user-attachments/assets/a27fcd4e-5f85-4fc8-aefa-e8982b4b9a1c)
+![Coding Standard 2-images-3](https://github.com/user-attachments/assets/74a7667b-3b56-4fc0-b280-7acacdc4307c)
+
