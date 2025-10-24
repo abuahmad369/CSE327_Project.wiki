@@ -3,13 +3,9 @@
 ## 1. Coding Standard  
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-FF0000?style=for-the-badge&logo=git&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Code-Standards)
 ---
-
 ## 2. Documentation Tool  
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-1E3A8A?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/yourusername/yourrepo/wiki/Sphinx-Documentation-Tool)
-
 ---
-
 ## 3. Software Requirements Specification
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-059669?style=for-the-badge&logo=notion&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Software-Requirements-Specification)
-
 ---
