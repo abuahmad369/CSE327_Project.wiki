@@ -1,7 +1,7 @@
 # 🗳️ University E-Voting System Dashboard  
 ---
 ## 1. Coding Standard  
-[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-FF0000?style=for-the-badge&logo=git&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Code-standards)
+[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-FF0000?style=for-the-badge&logo=git&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Coding-Strand)
 
 ---
 
