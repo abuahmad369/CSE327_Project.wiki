@@ -1,2 +1,2 @@
 ##  Code Documentation Tool 1
-[![🚀 Explore Code Documentation Tool ](https://img.shields.io/badge/VIEW_CODE_Documentation_Tools-1-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Code-Documentation-Tools-1)
+[![🚀 Explore Code Documentation Tool ](https://img.shields.io/badge/VIEW_CODE_Documentation_Tools-1-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Code-Documentation-Tools)
