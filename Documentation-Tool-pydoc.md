@@ -29,3 +29,4 @@ Why not Pydoc?
 ● Not suitable for large projects 
 ● Minimal customization 
 ● No support for markdown or reStructuredText 
+[Documentation Tool_ Pydoc.pdf](https://github.com/user-attachments/files/23304168/Documentation.Tool_.Pydoc.pdf)
