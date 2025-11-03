@@ -1,4 +1,4 @@
-# 🗳️ # 🗳️ CampusCast : University E-Voting System
+# 🗳️CampusCast : University E-Voting System
 
 <p align="center">
   <img width="320" height="320" alt="online-voting" src="https://github.com/user-attachments/assets/2422ca95-a33d-4f51-9e25-f25ae51952da" />
