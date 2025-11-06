@@ -1,0 +1,6 @@
+UML :: https://lucid.app/lucidchart/9f74a9a6-7897-4ca7-9db4-3aa9060d05cf/edit?invitationId=inv_3e2bae16-9f19-4a03-bcd0-688847c2af90&page=HWEp-vi-RSFO#
+
+
+[UML class.pdf](https://github.com/user-attachments/files/23381471/UML.class.pdf)
+
+
