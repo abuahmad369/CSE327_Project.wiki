@@ -3,4 +3,6 @@ UML :: https://lucid.app/lucidchart/9f74a9a6-7897-4ca7-9db4-3aa9060d05cf/edit?in
 
 [UML class.pdf](https://github.com/user-attachments/files/23381471/UML.class.pdf)
 
+https://github.com/abuahmad369/CSE327_Project/blob/main/docs/SDS/UML%20class.pdf
+
 
