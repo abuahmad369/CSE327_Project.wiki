@@ -7,6 +7,8 @@ https://github.com/abuahmad369/CSE327_Project/blob/main/docs/SDS/UML%20class.pdf
 
 https://github.com/abuahmad369/CSE327_Project/raw/main/docs/SDS/UML%20class.pdf
 
+https://campuscast.netlify.app
+
 
 ![UML class](https://github.com/user-attachments/assets/01877925-d236-49b6-8a8e-1f8053efc8a7)
 
