@@ -50,24 +50,34 @@ It models the structural relationships among major system entities such as `User
 - Facilitates **extendability** for future features like audit logs and result analytics.
 
 ---
+### 1. Use Case Diagram 
+<img width="1274" height="298" alt="VLLDZvim4BqZyHz6zD3sW7h8hMghpL9khLej8jVAWLbYhMCZspIRVlptUWpn6X3bP3-_-V3p6t5dBDDsE8iqiQe7g-2eh5LdQBd6nd8bqoHDp1ENFTFi33rhdbY7bRqA168msGcC6OF1XXc4tsa2SAzqYxfGGcbujTljFEPIT5eDiftmiYpJv2_LUVtHVR1lhD86Q9qc" src="https://github.com/user-attachments/assets/362e242a-b5b3-4535-8781-d4ea72cfd5d2" />
+
+
+---
+
+### 2. Extended Use Case Diagram
+
+<img width="940" height="1013" alt="ZLN1JXin4BtxAqPx0Gw1UqKZeYLjaLe9iIBNojaT5WklDxAzG5JrY_e9lV5btHrlp7eIrEH2visRiMVo_BXoNbhVDLfeVF3WMx2gVlHGAOkbLwqHxacPZRIoWOqidsIDXTzgX24jJQrH25dwraAsQZtQ3AI3rGugkWtQP-NQW1SxF9UcKfNqI71kAY5YFyYMixwLCZKK" src="https://github.com/user-attachments/assets/87c6b36c-7d23-4f16-9dc3-c6c4bd38a242" />
+
+---
+
+### 3. UML Diagram
+![UML class](https://github.com/user-attachments/assets/01877925-d236-49b6-8a8e-1f8053efc8a7)
+
+---
+### 4. UI design 🎨
+![UML class](https://github.com/user-attachments/assets/db7add88-d238-4e7f-b250-d51af55f8048)
+![UML class](https://github.com/user-attachments/assets/fff61b4d-8489-499e-8440-78229e03c202)
+![UML class](https://github.com/user-attachments/assets/fb7caebc-66bc-4b92-b398-0a806e5e8f3f)
+![UML class](https://github.com/user-attachments/assets/f0b2e7bf-9a06-4b1b-8d9a-3137854b35a3)
+![UML class](https://github.com/user-attachments/assets/d2628a03-276a-464d-8846-04194fa4281f)
+
+---
 
 ### Related Resources
 
 - **Lucidchart UML Diagram:** [View Here](https://lucid.app/lucidchart/9f74a9a6-7897-4ca7-9db4-3aa9060d05cf/edit?invitationId=inv_3e2bae16-9f19-4a03-bcd0-688847c2af90&page=HWEp-vi-RSFO#)
 - **PDF Version (GitHub):** [Open PDF](https://github.com/abuahmad369/CSE327_Project/blob/main/docs/SDS/UML%20class.pdf)
 - **Campuscast Website:** [https://campuscast.netlify.app](https://campuscast.netlify.app)
-
-![UML class](https://github.com/user-attachments/assets/01877925-d236-49b6-8a8e-1f8053efc8a7)
-
----
-### UI design 🎨
-![UML class](https://github.com/user-attachments/assets/db7add88-d238-4e7f-b250-d51af55f8048)
-![UML class](https://github.com/user-attachments/assets/fff61b4d-8489-499e-8440-78229e03c202)
-![UML class](https://github.com/user-attachments/assets/fb7caebc-66bc-4b92-b398-0a806e5e8f3f)
-![UML class](https://github.com/user-attachments/assets/f0b2e7bf-9a06-4b1b-8d9a-3137854b35a3)
-![UML class](https://github.com/user-attachments/assets/d2628a03-276a-464d-8846-04194fa4281f)
-![UML class](https://github.com/user-attachments/assets/dda96a95-6475-466a-991e-db39de72efc3)
-![UML class](https://github.com/user-attachments/assets/0912bbb1-fbd2-4223-a18d-83c0620cd05e)
-![UML class](https://github.com/user-attachments/assets/d3244727-a72f-40a9-8793-b3e18d5ecbb4)
-![UML class](https://github.com/user-attachments/assets/a54fff36-d8ae-4b0b-be80-acfa75771fe6)
 
