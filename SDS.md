@@ -4,7 +4,7 @@
 
 [![🧠 View in Lucidchart](https://img.shields.io/badge/View_in_Lucidchart-FA6400?style=for-the-badge&logo=lucidchart&logoColor=white)](https://lucid.app/lucidchart/9f74a9a6-7897-4ca7-9db4-3aa9060d05cf/edit?invitationId=inv_3e2bae16-9f19-4a03-bcd0-688847c2af90&page=HWEp-vi-RSFO#)
 
-[![🌐 Visit Campuscast](https://img.shields.io/badge/Visit_Campuscast_Website-F4CCCC?style=for-the-badge&logo=netlify&logoColor=white)](https://campuscast.netlify.app)
+[![🌐 Visit Campuscast](https://img.shields.io/badge/Visit_Campuscast_Website-7FFFD4?style=for-the-badge&logo=netlify&logoColor=white)](https://campuscast.netlify.app)
 
 <p align="center">
   <img width="320" height="320" alt="online-voting" src="https://github.com/user-attachments/assets/2422ca95-a33d-4f51-9e25-f25ae51952da" />
