@@ -78,6 +78,6 @@ It models the structural relationships among major system entities such as `User
 ### Related Resources
 
 - **Lucidchart UML Diagram:** [View Here](https://lucid.app/lucidchart/9f74a9a6-7897-4ca7-9db4-3aa9060d05cf/edit?invitationId=inv_3e2bae16-9f19-4a03-bcd0-688847c2af90&page=HWEp-vi-RSFO#)
-- **PDF Version (GitHub):** [Open PDF](https://github.com/abuahmad369/CSE327_Project/blob/main/docs/SDS/UML%20class.pdf)
+- **PDF Version (GitHub):** [Open PDF](https://github.com/abuahmad369/CSE327_Project/tree/main/docs/SDS)
 - **Campuscast Website:** [https://campuscast.netlify.app](https://campuscast.netlify.app)
 
