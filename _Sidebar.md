@@ -10,8 +10,8 @@
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-059669?style=for-the-badge&logo=notion&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Software-Requirements-Specification)
 ---
 ## 4. Software Design Specification  
-[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-3d85c6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Architectural-Design-Pattern-%3A-%28MVC%29)
+[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-3d85c6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/SDS)
 ----
 
 ## 5. Architectural Design Pattern : (MVC)  
-[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-F4CCCC?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/SDS)
+[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-F4CCCC?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Architectural-Design-Pattern-%3A-%28MVC%29)
