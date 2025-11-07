@@ -11,3 +11,7 @@
 ---
 ## 4. Software Design Specification  
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-F4CCCC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/SDS)
+----
+
+## 5. Architectural Design Pattern : (MVC)  
+[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-F4CCCC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/SDS)
