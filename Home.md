@@ -27,4 +27,5 @@ A secure, transparent, and user-friendly web application for conducting **univer
 - [[Code Standards]]
 - [[Documentation Tool]]
 - [[SDS]]
+- [[Architectural Design Pattern : (MVC)]]
 ---
