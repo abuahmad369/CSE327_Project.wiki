@@ -21,7 +21,7 @@
 
 ---
 
-### 🧩 Overview
+### Overview
 
 This UML Class Diagram represents the **object-oriented architecture** of the *Campuscast* university e-voting platform.  
 It models the structural relationships among major system entities such as `User`, `Admin`, `Candidate`, `Election`, and `Vote`.
@@ -41,7 +41,7 @@ It models the structural relationships among major system entities such as `User
 
 ---
 
-### 🧮 Core Design Notes
+### Core Design Notes
 
 - Implements **inheritance** for `User → Admin, Voter`.  
 - Uses **associations** between `Election`, `Candidate`, and `Vote`.  
@@ -51,20 +51,23 @@ It models the structural relationships among major system entities such as `User
 
 ---
 
-### 📘 Related Resources
+### Related Resources
 
 - **Lucidchart UML Diagram:** [View Here](https://lucid.app/lucidchart/9f74a9a6-7897-4ca7-9db4-3aa9060d05cf/edit?invitationId=inv_3e2bae16-9f19-4a03-bcd0-688847c2af90&page=HWEp-vi-RSFO#)
 - **PDF Version (GitHub):** [Open PDF](https://github.com/abuahmad369/CSE327_Project/blob/main/docs/SDS/UML%20class.pdf)
 - **Campuscast Website:** [https://campuscast.netlify.app](https://campuscast.netlify.app)
 
 ![UML class](https://github.com/user-attachments/assets/01877925-d236-49b6-8a8e-1f8053efc8a7)
-<img width="1920" height="1080" alt="Screenshot (82)" src="https://github.com/user-attachments/assets/db7add88-d238-4e7f-b250-d51af55f8048" />
-<img width="1920" height="1080" alt="Screenshot (83)" src="https://github.com/user-attachments/assets/fff61b4d-8489-499e-8440-78229e03c202" />
-<img width="1920" height="1080" alt="Screenshot (84)" src="https://github.com/user-attachments/assets/fb7caebc-66bc-4b92-b398-0a806e5e8f3f" />
-<img width="1920" height="1080" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/f0b2e7bf-9a06-4b1b-8d9a-3137854b35a3" />
-<img width="1920" height="1080" alt="Screenshot (86)" src="https://github.com/user-attachments/assets/d2628a03-276a-464d-8846-04194fa4281f" />
-<img width="1920" height="1080" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/dda96a95-6475-466a-991e-db39de72efc3" />
-<img width="1920" height="1080" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/0912bbb1-fbd2-4223-a18d-83c0620cd05e" />
-<img width="1920" height="1080" alt="Screenshot (89)" src="https://github.com/user-attachments/assets/d3244727-a72f-40a9-8793-b3e18d5ecbb4" />
-<img width="1920" height="1080" alt="Screenshot (90)" src="https://github.com/user-attachments/assets/a54fff36-d8ae-4b0b-be80-acfa75771fe6" />
+
+---
+### UI design 🎨
+![UML class](https://github.com/user-attachments/assets/db7add88-d238-4e7f-b250-d51af55f8048)
+![UML class](https://github.com/user-attachments/assets/fff61b4d-8489-499e-8440-78229e03c202)
+![UML class](https://github.com/user-attachments/assets/fb7caebc-66bc-4b92-b398-0a806e5e8f3f)
+![UML class](https://github.com/user-attachments/assets/f0b2e7bf-9a06-4b1b-8d9a-3137854b35a3)
+![UML class](https://github.com/user-attachments/assets/d2628a03-276a-464d-8846-04194fa4281f)
+![UML class](https://github.com/user-attachments/assets/dda96a95-6475-466a-991e-db39de72efc3)
+![UML class](https://github.com/user-attachments/assets/0912bbb1-fbd2-4223-a18d-83c0620cd05e)
+![UML class](https://github.com/user-attachments/assets/d3244727-a72f-40a9-8793-b3e18d5ecbb4)
+![UML class](https://github.com/user-attachments/assets/a54fff36-d8ae-4b0b-be80-acfa75771fe6)
 
