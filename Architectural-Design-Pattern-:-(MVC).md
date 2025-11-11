@@ -71,7 +71,7 @@ In addition to MVC, supporting patterns can be integrated for cleaner structure:
 
 ---
 
-## 📊 Benefits Summary
+## 📊 Benefits
 
 | **Benefit** | **Description** |
 |--------------|----------------|
