@@ -12,8 +12,12 @@ The goal of this test was to confirm that invalid inputs are rejected with prope
 
 - **loginValidation.js**  
     Contains the validation function used to check email, password, and role values.
+<img width="1920" height="1080" alt="Screenshot (116)" src="https://github.com/user-attachments/assets/57123148-a461-4e2b-8c21-496a9de742c4" />
+
 - **login-tests.html**  
     Browser-based test runner that executes the test cases and prints the results.
+<img width="1920" height="1080" alt="Screenshot (117)" src="https://github.com/user-attachments/assets/9c29c16a-77f9-43b6-aa85-a7fe3a7daaa9" />
+
 
 **3\. Validation Logic Summary**
 
@@ -71,6 +75,8 @@ The validation function checks the following:
 - Result: Passed
 
 All test cases matched the expected outcomes, and no unexpected behavior was observed.
+<img width="1920" height="1080" alt="Screenshot (115)" src="https://github.com/user-attachments/assets/343180af-b39e-4eee-b16a-9ca8f961d66a" />
+
 
 **6\. Conclusion**
 
