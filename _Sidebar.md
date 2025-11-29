@@ -15,3 +15,8 @@
 
 ## 5. Architectural Design Pattern : (MVC)  
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-F4CCCC?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Architectural-Design-Pattern-%3A-%28MVC%29)
+----
+## 6. Login Feature Unit Test Report by TAR 
+[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-3d85c6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Login-Feature-Unit-Test-Report-by-TAR)
+
+
