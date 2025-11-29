@@ -1,25 +1,30 @@
-**CampusCast**
+<div align="center">
+  <h1 style="color: #4A90E2">CampusCast</h1>
+  <h2 style="color: #333333">Login Feature Unit Test Report by TAR</h2>
+</div>
 
-**Login Feature Unit Test Report by TAR**
 
-**1\. Introduction**
+
+
+# **1. Introduction**
 
 The CampusCast system includes a login feature that allows users to enter their email, password, and role to access the platform. Before sending the information to the database, basic input validation is required to ensure the data is correct. For this purpose, a separate JavaScript file named **loginValidation.js** was created, and a set of unit tests was written to check if the validation logic works properly.
 
 The goal of this test was to confirm that invalid inputs are rejected with proper error messages and only correct inputs are accepted.
 
-**2\. Files Used**
+# **2. Files Used**
 
 - **loginValidation.js**  
-    Contains the validation function used to check email, password, and role values.
-<img width="1920" height="1080" alt="Screenshot (116)" src="https://github.com/user-attachments/assets/57123148-a461-4e2b-8c21-496a9de742c4" />
+  Contains the validation function used to check email, password, and role values.  
+
+  ![Screenshot (116)](https://github.com/user-attachments/assets/57123148-a461-4e2b-8c21-496a9de742c4)
 
 - **login-tests.html**  
-    Browser-based test runner that executes the test cases and prints the results.
-<img width="1920" height="1080" alt="Screenshot (117)" src="https://github.com/user-attachments/assets/9c29c16a-77f9-43b6-aa85-a7fe3a7daaa9" />
+  Browser-based test runner that executes the test cases and prints the results.  
 
+  ![Screenshot (117)](https://github.com/user-attachments/assets/9c29c16a-77f9-43b6-aa85-a7fe3a7daaa9)
 
-**3\. Validation Logic Summary**
+# **3. Validation Logic Summary**
 
 The validation function checks the following:
 
@@ -36,13 +41,13 @@ The validation function checks the following:
 **If everything is correct, it returns:**  
 **ok: true.**
 
-**4\. Test Environment**
+# **4. Test Environment**
 
 - Executed in a normal web browser.
 - No external libraries were used.
 - Test results were displayed using a custom test runner inside **login-tests.html.**
 
-**5\. Test Cases and Results**
+# **5. Test Cases and Results**
 
 **Test Case L1: Missing Email**
 
@@ -75,10 +80,13 @@ The validation function checks the following:
 - Result: Passed
 
 All test cases matched the expected outcomes, and no unexpected behavior was observed.
-<img width="1920" height="1080" alt="Screenshot (115)" src="https://github.com/user-attachments/assets/343180af-b39e-4eee-b16a-9ca8f961d66a" />
+
+![Screenshot (115)](https://github.com/user-attachments/assets/343180af-b39e-4eee-b16a-9ca8f961d66a)
+![Screenshot (118)](https://github.com/user-attachments/assets/03a6e38f-632f-4d0e-bf53-7d76a9ea8eba)
 
 
-**6\. Conclusion**
+
+# **6. Conclusion**
 
 All five test cases passed successfully. The login validation function correctly handles both valid and invalid inputs. Errors are returned properly in Bangla, and the checks for email format, password length, and valid role selection are functioning as intended.
 
