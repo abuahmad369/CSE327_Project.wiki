@@ -51,14 +51,14 @@ It models the structural relationships among major system entities such as `User
 
 ---
 ### 1. Use Case Diagram 
-<img width="1274" height="298" alt="VLLDZvim4BqZyHz6zD3sW7h8hMghpL9khLej8jVAWLbYhMCZspIRVlptUWpn6X3bP3-_-V3p6t5dBDDsE8iqiQe7g-2eh5LdQBd6nd8bqoHDp1ENFTFi33rhdbY7bRqA168msGcC6OF1XXc4tsa2SAzqYxfGGcbujTljFEPIT5eDiftmiYpJv2_LUVtHVR1lhD86Q9qc" src="https://github.com/user-attachments/assets/362e242a-b5b3-4535-8781-d4ea72cfd5d2" />
+<img alt="VLLDZvim4BqZyHz6zD3sW7h8hMghpL9khLej8jVAWLbYhMCZspIRVlptUWpn6X3bP3-_-V3p6t5dBDDsE8iqiQe7g-2eh5LdQBd6nd8bqoHDp1ENFTFi33rhdbY7bRqA168msGcC6OF1XXc4tsa2SAzqYxfGGcbujTljFEPIT5eDiftmiYpJv2_LUVtHVR1lhD86Q9qc" src="https://github.com/user-attachments/assets/362e242a-b5b3-4535-8781-d4ea72cfd5d2" />
 
 
 ---
 
 ### 2. Extended Use Case Diagram
 
-<img width="940" height="1013" alt="ZLN1JXin4BtxAqPx0Gw1UqKZeYLjaLe9iIBNojaT5WklDxAzG5JrY_e9lV5btHrlp7eIrEH2visRiMVo_BXoNbhVDLfeVF3WMx2gVlHGAOkbLwqHxacPZRIoWOqidsIDXTzgX24jJQrH25dwraAsQZtQ3AI3rGugkWtQP-NQW1SxF9UcKfNqI71kAY5YFyYMixwLCZKK" src="https://github.com/user-attachments/assets/87c6b36c-7d23-4f16-9dc3-c6c4bd38a242" />
+<img alt="ZLN1JXin4BtxAqPx0Gw1UqKZeYLjaLe9iIBNojaT5WklDxAzG5JrY_e9lV5btHrlp7eIrEH2visRiMVo_BXoNbhVDLfeVF3WMx2gVlHGAOkbLwqHxacPZRIoWOqidsIDXTzgX24jJQrH25dwraAsQZtQ3AI3rGugkWtQP-NQW1SxF9UcKfNqI71kAY5YFyYMixwLCZKK" src="https://github.com/user-attachments/assets/87c6b36c-7d23-4f16-9dc3-c6c4bd38a242" />
 
 ---
 
