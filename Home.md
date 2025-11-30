@@ -29,4 +29,5 @@ A secure, transparent, and user-friendly web application for conducting **univer
 - [[SDS]]
 - [[Architectural Design Pattern : (MVC)]]
 - [[Login Feature Unit Test Report by TAR]]
+- [[Registration Feature Unit Test Report by TAR]]
 ---
