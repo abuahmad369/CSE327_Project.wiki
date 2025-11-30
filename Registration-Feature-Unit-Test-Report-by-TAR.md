@@ -24,6 +24,7 @@ The objective of this unit test is to confirm that incorrect or incomplete regis
 
 - **reg-tests.html**  
   Browser based test runner that executes the registration test cases and prints the results.
+
 ![Screenshot (122)](https://github.com/user-attachments/assets/541a3f98-0885-427c-93dd-7161471defb3)
 
 # **3. Validation Logic Summary**
