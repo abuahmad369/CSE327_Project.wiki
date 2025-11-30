@@ -124,4 +124,4 @@ In addition to MVC, supporting patterns can be integrated for a cleaner structur
 ---
 
 ## 🧮 Visual Overview
-<img width="1435" height="498" alt="mvc-diagram" src="https://github.com/user-attachments/assets/42226b4e-11f2-434e-9f5f-87cf79bacc75" />
+<img alt="mvc-diagram" src="https://github.com/user-attachments/assets/42226b4e-11f2-434e-9f5f-87cf79bacc75" />
