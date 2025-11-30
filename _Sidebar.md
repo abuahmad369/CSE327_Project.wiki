@@ -18,5 +18,7 @@
 ----
 ## 6. Login Feature Unit Test Report by TAR 
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-3d85c6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Login-Feature-Unit-Test-Report-by-TAR)
-
+----
+## 7. Registration Feature Unit Test Report by TAR
+[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-3d85c6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Registration-Feature-Unit-Test-Report-by-TAR)
 
