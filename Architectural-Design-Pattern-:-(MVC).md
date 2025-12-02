@@ -33,7 +33,7 @@ Our Model is **Supabase**:
 This represents the **data layer**.
 
 ## **View**
-Your View is the **HTML and CSS**:
+Our View is the **HTML and CSS**:
 
 - `login.html`
 - `reg.html`
@@ -49,7 +49,7 @@ These files render:
 This represents what the user interacts with.
 
 ## **Controller**
-Your Controller is your **JavaScript logic**:
+Our Controller is our **JavaScript logic**:
 
 - `loginValidation.js`
 - `loginUser()` function inside the login page
