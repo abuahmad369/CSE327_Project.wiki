@@ -22,7 +22,7 @@
 ## 7. Registration Feature Unit Test Report by TAR
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-3d85c6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Registration-Feature-Unit-Test-Report-by-TAR)
 
-## 8. Register Voter Test Feature Unit Test Report by SAL
+## 8. Unit Test Register Voter by SAL
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-3d85c6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Unit-test-Registervoter-by-SAL)
 
 ## 9. Register Voter (Approve) Feature Unit Test by SAL
