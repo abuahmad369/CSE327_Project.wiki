@@ -28,5 +28,8 @@
 ## 9. Register Voter (Approve) Feature Unit Test by SAL
 [![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-3d85c6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Register-voter-approve-feature-unit-test-by-SAL)
 
+## 10. Voter.html Unit Test Report By AAH
+[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-3d85c6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Voter.html-Unit-Test-Report-By-AAH)
 
-
+## 11. Vote.html Unit Test Report by ‐ AAH
+[![Cast Vote](https://img.shields.io/badge/Take_a_Look-Now-3d85c6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuahmad369/CSE327_Project/wiki/Vote.html-Unit-Test-Report-by-%E2%80%90-AAH)
