@@ -30,4 +30,5 @@ A secure, transparent, and user-friendly web application for conducting **univer
 - [[Architectural Design Pattern : (MVC)]]
 - [[Login Feature Unit Test Report by TAR]]
 - [[Registration Feature Unit Test Report by TAR]]
+- [[Unit test Registervoter by SAL]]
 ---
