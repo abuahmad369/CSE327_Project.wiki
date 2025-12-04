@@ -49,7 +49,7 @@ Each test is listed below with its individual pass/fail status.
 | 9   | getElectionIdFromUrl() correctly parses election_id query parameter | ✔️ PASS |
 | 10  | saveVoteHistoryEntry() successfully stores entries in cc_voteHistory | ✔️ PASS |
 | 11  | Vote history entries contain the correct data structure | ✔️ PASS |
-<img alt="vote unit test" src="https://github.com/user-attachments/assets/8802d9f6-6140-4482-b3e7-dbb3c1d5c210" />
+
 
 
 
@@ -62,6 +62,9 @@ Each test is listed below with its individual pass/fail status.
 | **Tests Failed** | 0   |
 | **Overall Status** | ✔️ **ALL TESTS PASSED** |
 
+<img alt="vote unit test 2" src="https://github.com/user-attachments/assets/75a5f0b1-950b-4a5e-b4fd-17e27a98b345" />
+
+
 ## **Notes & Recommendations**
 
 - The page's DOM structure is stable and adheres to expected HTML layout.
@@ -73,7 +76,7 @@ Each test is listed below with its individual pass/fail status.
   - Supabase API mocking
   - Election state-based UI blocking
   - Form submission flow tests
-<img alt="test js 2" src="https://github.com/user-attachments/assets/8ba28a92-e8ec-4656-ba8f-94a89b648d9c" />
+<img alt="vote test" src="https://github.com/user-attachments/assets/c9eebbc7-b76a-4b04-b097-bae34212a44a" />
 
 
 
