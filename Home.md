@@ -31,4 +31,5 @@ A secure, transparent, and user-friendly web application for conducting **univer
 - [[Login Feature Unit Test Report by TAR]]
 - [[Registration Feature Unit Test Report by TAR]]
 - [[Unit test Registervoter by SAL]]
+- [[Register voter approve feature unit test by SAL]]
 ---
