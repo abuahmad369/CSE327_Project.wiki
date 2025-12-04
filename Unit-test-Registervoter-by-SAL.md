@@ -62,6 +62,8 @@
 ---
 # 5. Unit code segment
 
+**test-registervoter.html**
+
 <img alt="voter delete function" src="https://github.com/user-attachments/assets/cc107a2c-a4c1-47b5-94cc-07b9c1863f91" />
 
 
@@ -81,10 +83,6 @@
 
 **Conclusion:**  
 All unit tests for the local mock voter management functions have passed. The UI correctly renders the table, updates voter data, deletes voters, and handles errors properly.  
-
-**Notes:**  
-- All actions are local; no database integration tested.  
-- For real deployment, tests should be extended with Supabase API integration.
 
 ---
 
